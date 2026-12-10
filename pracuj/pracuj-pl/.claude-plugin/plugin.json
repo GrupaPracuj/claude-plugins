@@ -1,0 +1,24 @@
+{
+  "name": "pracuj-pl",
+  "displayName": "Pracuj.pl",
+  "version": "1.0.0",
+  "description": "Search current job offers from Pracuj.pl and open the ones you like on Pracuj.pl.",
+  "author": {
+    "name": "Grupa Pracuj",
+    "url": "https://www.pracuj.pl/"
+  },
+  "homepage": "https://www.pracuj.pl/",
+  "repository": "https://github.com/GrupaPracuj/claude-plugins",
+  "privacyPolicyUrl": "https://grupapracuj.pl/prywatnosc/polityka-prywatnosci",
+  "termsOfServiceUrl": "https://grupapracuj.pl/prywatnosc/regulamin",
+  "supportUrl": "https://pomoc.pracuj.pl/hc/pl",
+  "icon": "./icon.png",
+  "license": "Apache-2.0",
+  "keywords": [
+    "jobs",
+    "job-search",
+    "poland",
+    "pracuj",
+    "recruitment"
+  ]
+}
