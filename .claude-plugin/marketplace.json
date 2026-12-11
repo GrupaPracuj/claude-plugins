@@ -11,6 +11,13 @@
       "description": "Search, compare and view current IT job offers published on theprotocol.it in Poland.",
       "category": "productivity",
       "tags": ["jobs", "job-search", "career", "recruitment", "it", "poland", "theprotocol"]
+    },
+    {
+      "name": "pracuj-pl",
+      "source": "./pracuj/pracuj-pl",
+      "description": "Search current job offers from Pracuj.pl and open the ones you like on Pracuj.pl.",
+      "category": "productivity",
+      "tags": ["jobs", "job-search", "career", "recruitment", "poland", "pracuj"]
     }
   ]
 }
