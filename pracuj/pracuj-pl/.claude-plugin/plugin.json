@@ -1,7 +1,7 @@
 {
   "name": "pracuj-pl",
   "displayName": "Pracuj.pl",
-  "version": "1.0.1",
+  "version": "1.0.0",
   "description": "Search current job offers from Pracuj.pl and open the ones you like on Pracuj.pl.",
   "author": {
     "name": "Grupa Pracuj",
