@@ -2,7 +2,7 @@
   "mcpServers": {
     "pracuj.pl": {
       "type": "http",
-      "url": "https://filtrujacyfranciszek.pracuj.pl/mcp?client=claude"
+      "url": "https://filtrujacyfranciszek.pracuj.pl/mcp/claude"
     }
   }
 }

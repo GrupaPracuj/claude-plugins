@@ -8,7 +8,7 @@ Pracuj.pl helps you find job offers in Poland without leaving the conversation. 
 
 | Component | Details |
 |---|---|
-| MCP server | `pracuj.pl` → `https://filtrujacyfranciszek.pracuj.pl/mcp?client=claude` (streamable HTTP, no authentication) |
+| MCP server | `pracuj.pl` → `https://filtrujacyfranciszek.pracuj.pl/mcp/claude` (streamable HTTP, no authentication) |
 | Skill | `pracuj-job-search` — maps natural-language requests to search filters, shows results and offer details |
 
 ### MCP tools (all read-only)
